@@ -1,0 +1,4 @@
+txn_id,txn_date,description,debit,credit,reference
+B001,2026-01-05,Payment from Ramesh Traders,0,59000,INV-1001
+B002,2026-01-06,Payment to ABC Supplies,50000,0,INV-1001
+B003,2026-01-07,Salary Paid,120000,0,SAL-JAN

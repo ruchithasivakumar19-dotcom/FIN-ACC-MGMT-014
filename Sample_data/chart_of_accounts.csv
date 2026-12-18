@@ -1,0 +1,14 @@
+account_code,account_name,account_type,parent_group
+1001,Cash,Asset,Current Asset
+1002,Bank - HDFC,Asset,Current Asset
+1100,Accounts Receivable,Asset,Current Asset
+1200,Inventory,Asset,Current Asset
+2001,Accounts Payable,Liability,Current Liability
+2100,GST Payable,Liability,Current Liability
+3001,Share Capital,Equity,Equity
+4001,Sales Revenue,Revenue,Revenue
+5001,Cost of Goods Sold,Expense,COGS
+6001,Rent Expense,Expense,Operating Expense
+6002,Salary Expense,Expense,Operating Expense
+6003,Electricity Expense,Expense,Operating Expense
+6004,Marketing Expense,Expense,Operating Expense

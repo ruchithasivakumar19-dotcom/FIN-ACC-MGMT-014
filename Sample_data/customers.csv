@@ -1,0 +1,4 @@
+customer_id,customer_name,email,city,credit_limit
+C001,Ramesh Traders,ramesh@gmail.com,Chennai,500000
+C002,Priya Stores,priya@gmail.com,Madurai,300000
+C003,Global Mart,global@gmail.com,Coimbatore,1000000

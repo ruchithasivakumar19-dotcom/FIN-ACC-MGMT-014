@@ -1,0 +1,4 @@
+expense_id,expense_date,category,vendor_id,amount,payment_mode
+E001,2026-01-02,Rent,V001,25000,Bank
+E002,2026-01-03,Salary,V002,120000,Bank
+E003,2026-01-04,Marketing,V003,15000,UPI

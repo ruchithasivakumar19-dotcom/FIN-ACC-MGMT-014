@@ -1,0 +1,7 @@
+entry_id,entry_date,account_code,debit,credit,narration
+JE001,2026-01-05,1002,59000.0,0.0,Bank Receipt - Ramesh
+JE001,2026-01-05,4001,0.0,59000.0,Sales Revenue
+JE002,2026-01-06,6001,25000.0,0.0,Rent Paid
+JE002,2026-01-06,1002,0.0,25000.0,Rent Paid from Bank
+JE-INV-1050,2026-12-18,6004,59000.0,0.0,Invoice INV-1050
+JE-INV-1050,2026-12-18,1002,0.0,59000.0,Invoice INV-1050
